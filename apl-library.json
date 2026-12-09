@@ -1,20 +1,20 @@
 {
-  "name": "btsocket",
-  "package": "btsocket",
-  "version": "1.0.0",
-  "title": "مكتبة btsocket — مكتبة btsocket للغة APL للغة APL",
-  "description": "مكتبة btsocket للغة APL. كلمات عربية للغة APL تلف حزمة btsocket.",
-  "entry": "btsocket_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "btsocket"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "btsocket"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-btsocket"
+ "name": "btsocket",
+ "package": "btsocket",
+ "version": "1.0.0",
+ "title": "مكتبة btsocket للغة APL",
+ "description": "مكتبة btsocket للغة APL. كلمات عربية للغة APL تلف حزمة btsocket.",
+ "entry": "btsocket_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "btsocket"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "btsocket"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-btsocket"
 }
